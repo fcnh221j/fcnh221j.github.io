@@ -1,0 +1,1863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>字幕在日本不卡免费完整_高清视频观看体验_专业字幕与流畅播放</title>
+<meta name="description" content="字幕在日本不卡免费完整官方网站，专注打造高品质视频内容平台，提供高清流畅的视频播放体验与专业字幕服务，汇聚多元创作者与优质视频内容。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23223a52'/%3E%3Crect x='18' y='34' width='44' height='32' rx='8' fill='%2357c7ff'/%3E%3Cpath d='M68 44l18-11v34L68 56z' fill='%23ffb84d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16212e;
+  --ink-2:#3c4d61;
+  --muted:#6b7c90;
+  --bg:#f2f5f9;
+  --card:#ffffff;
+  --line:#dbe3ec;
+  --blue:#1f5f99;
+  --blue-deep:#153d64;
+  --cyan:#1d9fd1;
+  --ice:#e6f4fb;
+  --amber:#e79a2b;
+  --radius:14px;
+  --shadow:0 10px 26px rgba(22,42,66,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:150px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1180px,94vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ============ 公告条 + 页头 吸顶 ============ */
+.sticky-head{position:sticky;top:0;z-index:120;}
+.notice-bar{
+  background:linear-gradient(90deg,#153d64,#1f5f99 55%,#1d8cb8);
+  color:#eaf6ff;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.notice-bar .wrap{
+  display:flex;align-items:center;gap:12px;
+  padding:7px 0;
+}
+.notice-badge{
+  flex:none;background:#ffcf6b;color:#3a2a08;
+  font-weight:700;font-size:11px;line-height:1;
+  padding:4px 7px;border-radius:4px;letter-spacing:.08em;
+}
+.notice-text{
+  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+}
+.notice-text b{color:#ffd98a;font-weight:600;}
+.notice-close{
+  margin-left:auto;flex:none;background:transparent;border:0;color:#cfe7f7;
+  font-size:16px;line-height:1;padding:2px 4px;
+}
+.notice-close:hover{color:#fff;}
+
+header.site-head{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  display:flex;align-items:center;gap:20px;
+  padding:12px 0;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none;}
+.brand-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,#1f5f99,#1d9fd1);
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;
+  box-shadow:0 4px 10px rgba(29,120,180,.34);
+}
+.brand-name{font-weight:800;font-size:18px;letter-spacing:.02em;line-height:1.2;}
+.brand-name small{display:block;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.16em;}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{
+  display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14.5px;
+}
+nav.main-nav a{
+  padding:6px 2px;color:var(--ink-2);font-weight:600;position:relative;
+}
+nav.main-nav a:hover{color:var(--blue);}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:var(--cyan);transform:scaleX(0);transition:transform .22s;
+}
+nav.main-nav a:hover::after{transform:scaleX(1);}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none;}
+.search-box{position:relative;}
+.search-box input{
+  width:190px;padding:8px 34px 8px 12px;border:1px solid var(--line);
+  border-radius:999px;background:#f6f9fc;font-size:13.5px;color:var(--ink);
+  outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{
+  border-color:var(--cyan);box-shadow:0 0 0 3px rgba(29,159,209,.16);background:#fff;
+}
+.search-box .sicon{
+  position:absolute;right:11px;top:50%;transform:translateY(-50%);
+  font-size:13px;color:var(--muted);pointer-events:none;
+}
+.search-hint{
+  position:absolute;left:0;right:0;top:calc(100% + 6px);
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  box-shadow:var(--shadow);font-size:12.5px;color:var(--ink-2);
+  padding:8px 10px;display:none;z-index:50;
+}
+.search-hint.show{display:block;}
+.btn-ghost{
+  border:1px solid var(--blue);color:var(--blue);background:#fff;
+  border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:700;
+}
+.btn-ghost:hover{background:var(--ice);}
+.btn-solid{
+  border:0;border-radius:999px;padding:8px 17px;font-size:13.5px;font-weight:700;
+  background:linear-gradient(135deg,#1f5f99,#1d9fd1);color:#fff;
+  box-shadow:0 5px 12px rgba(23,110,170,.28);
+}
+.btn-solid:hover{filter:brightness(1.06);}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  width:40px;height:38px;font-size:18px;color:var(--ink-2);
+}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;}
+.mobile-nav.open{display:block;}
+.mobile-nav ul{list-style:none;margin:0;padding:8px 0;}
+.mobile-nav a{display:block;padding:10px 6px;font-weight:600;color:var(--ink-2);border-bottom:1px dashed var(--line);}
+.mobile-nav li:last-child a{border-bottom:0;}
+
+/* ============ 首屏 6:4 大幅图文 ============ */
+.hero{padding:46px 0 40px;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(620px 300px at 82% 8%,rgba(29,159,209,.13),transparent 70%),
+    radial-gradient(520px 320px at 6% 96%,rgba(31,95,153,.09),transparent 70%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);
+  gap:40px;align-items:center;position:relative;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:700;letter-spacing:.14em;color:var(--blue);
+  background:#dceef9;border-radius:999px;padding:5px 13px;margin:0 0 16px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cyan);}
+h1{
+  font-size:clamp(30px,4.2vw,48px);line-height:1.22;margin:0 0 8px;
+  letter-spacing:.01em;font-weight:900;color:var(--blue-deep);
+}
+.h1-sub{
+  font-size:clamp(16px,1.7vw,20px);font-weight:700;color:var(--ink-2);
+  margin:0 0 18px;letter-spacing:.03em;
+}
+.hero-intro{font-size:15.5px;color:var(--ink-2);margin:0 0 22px;max-width:56ch;}
+.hero-intro strong{color:var(--blue);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;margin:0 0 26px;list-style:none;padding:0;
+}
+.hero-stats li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 14px;box-shadow:0 3px 10px rgba(22,42,66,.05);
+}
+.hero-stats .num{
+  font-size:23px;font-weight:900;color:var(--blue);letter-spacing:.01em;line-height:1.2;
+}
+.hero-stats .num small{font-size:12px;font-weight:700;color:var(--muted);margin-left:2px;}
+.hero-stats .lbl{font-size:12.5px;color:var(--muted);margin-top:2px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.hero-actions .btn-solid,.hero-actions .btn-ghost{padding:11px 22px;font-size:14.5px;}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 42px rgba(18,52,84,.22);
+  border:1px solid #cddeeb;background:#0e2a44;
+}
+.hero-visual svg{width:100%;height:auto;display:block;}
+.hero-tag{
+  position:absolute;left:16px;bottom:16px;right:16px;
+  display:flex;align-items:center;gap:10px;
+  background:rgba(10,30,50,.72);backdrop-filter:blur(6px);
+  color:#eaf6ff;border-radius:11px;padding:9px 13px;font-size:12.5px;
+}
+.hero-tag .dot{width:8px;height:8px;border-radius:50%;background:#7ee0a1;flex:none;}
+.hero-tag b{font-weight:700;color:#ffd98a;}
+
+/* ============ 通用区块 ============ */
+section.block{padding:44px 0;}
+section.block.tint{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{
+  display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;
+  margin-bottom:26px;padding-bottom:14px;border-bottom:1px solid var(--line);
+}
+.sec-head h2{
+  font-size:clamp(21px,2.4vw,27px);margin:0;font-weight:900;color:var(--blue-deep);
+  letter-spacing:.01em;line-height:1.3;
+}
+.sec-head h2 span{color:var(--cyan);}
+.sec-head p{margin:0;color:var(--muted);font-size:13.5px;max-width:46ch;}
+.sec-head .sec-more{margin-left:auto;font-size:13.5px;font-weight:700;color:var(--blue);}
+.sec-head .sec-more:hover{text-decoration:underline;}
+
+/* 卡片通用 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 4px 14px rgba(22,42,66,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c3d8e8;}
+
+/* ============ 焦点内容 + 文字推荐 ============ */
+.focus-grid{
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px;
+  margin-bottom:30px;
+}
+.focus-main{overflow:hidden;display:flex;flex-direction:column;}
+.focus-main .cover{aspect-ratio:16/9;overflow:hidden;background:#0e2a44;}
+.focus-main .cover svg{width:100%;height:100%;object-fit:cover;}
+.focus-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;min-width:0;}
+.tag-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px;}
+.tag{
+  font-size:11.5px;font-weight:700;color:var(--blue);
+  background:var(--ice);border-radius:999px;padding:3px 10px;letter-spacing:.02em;
+}
+.tag.amber{background:#fdf1dd;color:#a2660c;}
+.focus-body h3{margin:0 0 8px;font-size:19px;line-height:1.45;font-weight:800;color:var(--ink);}
+.focus-body p{margin:0 0 14px;color:var(--ink-2);font-size:14px;}
+.meta-line{
+  display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);
+  margin-top:auto;padding-top:8px;
+}
+.meta-line b{color:var(--ink-2);font-weight:700;}
+.rec-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;}
+.rec-item{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;
+  padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:12px;
+}
+.rec-item .idx{
+  font-size:22px;font-weight:900;color:#c5d8e8;line-height:1;letter-spacing:-.02em;
+  flex:none;
+}
+.rec-inner{display:flex;gap:14px;align-items:flex-start;min-width:0;}
+.rec-inner h3{margin:0 0 5px;font-size:15.5px;font-weight:800;line-height:1.45;}
+.rec-inner p{margin:0;font-size:13px;color:var(--muted);}
+.rec-actions{display:flex;gap:8px;flex:none;}
+.icon-btn{
+  border:1px solid var(--line);background:#f8fbfd;border-radius:8px;
+  font-size:12.5px;color:var(--ink-2);padding:5px 9px;font-weight:600;
+  display:inline-flex;align-items:center;gap:4px;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--cyan);color:var(--blue);background:var(--ice);}
+.icon-btn.on{background:#fdeaea;border-color:#e78a8a;color:#c0392b;}
+
+/* ============ 视频流 两列卡片 ============ */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+.video-card{overflow:hidden;display:flex;flex-direction:column;}
+.video-card .cover{aspect-ratio:16/9;background:#0e2a44;position:relative;overflow:hidden;}
+.video-card .cover svg{width:100%;height:100%;}
+.play-dot{
+  position:absolute;left:12px;bottom:10px;
+  width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,.9);color:var(--blue-deep);
+  display:grid;place-items:center;font-size:13px;font-weight:900;
+  box-shadow:0 3px 10px rgba(0,0,0,.24);
+}
+.video-card .v-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1;min-width:0;}
+.video-card h3{margin:0 0 7px;font-size:16.5px;font-weight:800;line-height:1.45;}
+.video-card .v-desc{margin:0 0 12px;font-size:13.5px;color:var(--ink-2);}
+.v-stats{display:flex;flex-wrap:wrap;gap:13px;font-size:12px;color:var(--muted);margin-bottom:12px;}
+.v-stats b{color:var(--ink-2);font-weight:700;}
+.v-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;}
+
+/* ============ 关键词解析 深度长文 ============ */
+.analysis{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:34px;}
+.analysis-article h3{
+  font-size:17.5px;margin:26px 0 8px;font-weight:800;color:var(--blue-deep);
+  padding-left:12px;border-left:4px solid var(--cyan);line-height:1.4;
+}
+.analysis-article h3:first-child{margin-top:0;}
+.analysis-article p{margin:0 0 14px;color:var(--ink-2);font-size:14.8px;}
+.analysis-article p strong{color:var(--blue);}
+.analysis-side{display:flex;flex-direction:column;gap:16px;}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 18px 20px;box-shadow:0 4px 14px rgba(22,42,66,.05);
+}
+.side-card h3{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--blue-deep);}
+.side-card ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink-2);}
+.side-card li{margin-bottom:7px;}
+.side-card .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:6px 0;border-bottom:1px dashed var(--line);}
+.side-card .kv:last-child{border-bottom:0;}
+.side-card .kv b{color:var(--blue-deep);}
+.side-visual{border-radius:12px;overflow:hidden;border:1px solid var(--line);}
+.side-visual svg{width:100%;height:auto;display:block;}
+
+/* ============ 专题 ============ */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.topic-card{padding:20px 19px 22px;display:flex;flex-direction:column;}
+.topic-card .t-top{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.topic-no{
+  width:32px;height:32px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,#1f5f99,#1d9fd1);color:#fff;
+  display:grid;place-items:center;font-weight:900;font-size:14px;
+}
+.topic-status{
+  margin-left:auto;font-size:11.5px;font-weight:700;color:#1e7a4d;
+  background:#e5f6ec;border-radius:999px;padding:3px 9px;
+}
+.topic-card h3{margin:0 0 7px;font-size:16px;font-weight:800;line-height:1.45;}
+.topic-card .t-desc{margin:0 0 12px;font-size:13.3px;color:var(--muted);}
+.topic-card ol{margin:0;padding-left:18px;font-size:13.2px;color:var(--ink-2);}
+.topic-card li{margin-bottom:6px;}
+
+/* ============ 创作者 小型头像列表 ============ */
+.author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.author-card{padding:18px 18px 20px;display:flex;gap:13px;align-items:flex-start;}
+.avatar{
+  width:52px;height:52px;border-radius:50%;flex:none;
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:19px;
+  box-shadow:0 4px 10px rgba(22,42,66,.16);letter-spacing:.02em;
+}
+.a1{background:linear-gradient(135deg,#1f5f99,#57b6e0);}
+.a2{background:linear-gradient(135deg,#a2660c,#e7a93d);}
+.a3{background:linear-gradient(135deg,#2c6e5b,#5fc3a1);}
+.a4{background:linear-gradient(135deg,#6b4a9e,#a789d8);}
+.a5{background:linear-gradient(135deg,#b0453e,#ee8a72);}
+.a6{background:linear-gradient(135deg,#1e5c73,#43a5b8);}
+.author-main{min-width:0;}
+.author-main h3{margin:0 0 3px;font-size:15.5px;font-weight:800;}
+.author-field{font-size:12.3px;color:var(--cyan);font-weight:700;margin-bottom:6px;}
+.author-meta{font-size:12px;color:var(--muted);margin-bottom:7px;}
+.author-meta b{color:var(--ink-2);font-weight:700;}
+.author-bio{font-size:12.8px;color:var(--ink-2);margin:0;}
+.author-more{
+  border:1px solid var(--line);background:#f8fbfd;border-radius:8px;
+  font-size:12px;font-weight:700;color:var(--blue);padding:4px 10px;margin-top:9px;
+}
+.author-more:hover{background:var(--ice);}
+
+/* ============ 用户评价 评分摘要 + 列表 ============ */
+.comment-layout{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px;}
+.score-card{
+  background:linear-gradient(160deg,#153d64,#1f5f99 62%,#1d8cb8);
+  color:#eaf6ff;border-radius:var(--radius);padding:24px 22px 26px;
+  box-shadow:0 12px 28px rgba(18,56,92,.3);
+}
+.score-big{font-size:52px;font-weight:900;line-height:1;letter-spacing:-.02em;}
+.score-big small{font-size:16px;font-weight:600;color:#a9d6f0;margin-left:4px;}
+.stars{color:#ffcf6b;letter-spacing:.16em;font-size:16px;margin:8px 0 14px;}
+.score-card p{margin:0 0 18px;font-size:13.2px;color:#c9e2f2;}
+.score-bar{margin-bottom:11px;font-size:12.5px;}
+.score-bar .bar-top{display:flex;justify-content:space-between;margin-bottom:4px;color:#cfe7f7;}
+.bar-track{height:6px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#57c7ff,#a9e3ff);}
+.comment-list{display:grid;gap:14px;}
+.comment-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:15px 17px;font-size:13.8px;color:var(--ink-2);
+  box-shadow:0 3px 10px rgba(22,42,66,.04);
+}
+.comment-item .c-head{display:flex;align-items:center;gap:9px;margin-bottom:6px;}
+.c-avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;
+}
+.comment-item .c-name{font-weight:700;color:var(--ink);font-size:13.2px;}
+.comment-item .c-time{font-size:11.5px;color:var(--muted);margin-left:auto;}
+.comment-item .c-text{margin:0;}
+.comment-item .c-text q{font-style:normal;color:var(--blue);}
+.c-tags{margin-top:7px;display:flex;gap:6px;flex-wrap:wrap;}
+.c-tags span{font-size:11px;color:var(--muted);background:#f1f5f9;border-radius:999px;padding:2px 8px;}
+
+/* ============ 图文索引 ============ */
+.index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+.index-card{overflow:hidden;display:flex;flex-direction:column;}
+.index-card .cover{aspect-ratio:16/9;overflow:hidden;background:#123a57;}
+.index-card .cover svg{width:100%;height:100%;}
+.index-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1;min-width:0;}
+.index-body h3{margin:0 0 7px;font-size:16px;font-weight:800;line-height:1.45;}
+.index-body p{margin:0 0 12px;font-size:13.4px;color:var(--muted);}
+.index-body .meta-line{margin-top:auto;}
+
+/* ============ 榜单 紧凑条目 ============ */
+.rank-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;}
+.rank-col{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px 20px;}
+.rank-col h3{margin:0 0 14px;font-size:16px;font-weight:800;color:var(--blue-deep);display:flex;align-items:center;gap:8px;}
+.rank-col h3::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--cyan);}
+.rank-list{list-style:none;margin:0;padding:0;}
+.rank-list li{
+  display:flex;align-items:center;gap:12px;
+  padding:10px 0;border-bottom:1px dashed var(--line);font-size:13.6px;
+}
+.rank-list li:last-child{border-bottom:0;}
+.rk{
+  width:24px;height:24px;border-radius:7px;flex:none;
+  display:grid;place-items:center;font-weight:800;font-size:12px;
+  background:#eef3f8;color:var(--ink-2);
+}
+.rank-list li:nth-child(1) .rk{background:#ffcf6b;color:#4a3305;}
+.rank-list li:nth-child(2) .rk{background:#d6e4ef;color:#2f4a63;}
+.rank-list li:nth-child(3) .rk{background:#f3d9be;color:#724415;}
+.rank-list .rk-title{flex:1;min-width:0;font-weight:600;color:var(--ink);}
+.rank-list .rk-num{font-size:12px;color:var(--muted);flex:none;}
+
+/* ============ FAQ ============ */
+.faq-wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;}
+.faq-list details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:0 18px;margin-bottom:12px;box-shadow:0 3px 10px rgba(22,42,66,.04);
+}
+.faq-list details[open]{border-color:#b8d6e8;}
+.faq-list summary{
+  cursor:pointer;padding:14px 0;font-weight:700;font-size:14.5px;color:var(--ink);
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+.faq-list summary::-webkit-details-marker{display:none;}
+.faq-list summary::before{
+  content:"+";flex:none;width:20px;height:20px;border-radius:6px;
+  background:var(--ice);color:var(--blue);font-weight:900;
+  display:grid;place-items:center;font-size:13px;
+}
+.faq-list details[open] summary::before{content:"−";}
+.faq-list details p{margin:0 0 15px;font-size:13.6px;color:var(--ink-2);padding-left:30px;}
+
+/* 动态 / 合作 */
+.dyn-list{list-style:none;margin:0;padding:0;}
+.dyn-list li{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;
+  padding:14px 0;border-bottom:1px dashed var(--line);
+}
+.dyn-list li:last-child{border-bottom:0;}
+.dyn-date{font-size:12px;font-weight:800;color:var(--blue);letter-spacing:.02em;white-space:nowrap;padding-top:2px;}
+.dyn-list h3{margin:0 0 4px;font-size:14.5px;font-weight:800;}
+.dyn-list p{margin:0;font-size:13px;color:var(--muted);}
+.partner-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:16px 12px;text-align:center;font-size:13px;font-weight:700;color:var(--ink-2);
+}
+.partner span{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:3px;}
+.side-note{
+  background:linear-gradient(140deg,#153d64,#1f5f99);color:#eaf6ff;
+  border-radius:var(--radius);padding:22px 20px 24px;box-shadow:0 10px 24px rgba(18,56,92,.26);
+}
+.side-note h3{margin:0 0 10px;font-size:16px;font-weight:800;}
+.side-note p{margin:0 0 16px;font-size:13.2px;color:#c9e2f2;}
+.side-note .btn-solid{background:#ffcf6b;color:#3a2a08;box-shadow:none;}
+.side-note .btn-solid:hover{filter:brightness(1.04);}
+
+/* ============ 页脚 ============ */
+footer.site-foot{
+  background:#0f2233;color:#a9c1d4;padding:46px 0 26px;font-size:13.5px;
+  margin-top:10px;
+}
+.foot-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,2fr) minmax(0,2fr) minmax(0,3fr);gap:30px;}
+.foot-brand .brand-name{color:#fff;}
+.foot-brand p{font-size:13px;color:#8ba7bd;margin:12px 0 0;max-width:36ch;line-height:1.8;}
+.foot-col h3{color:#fff;font-size:14px;font-weight:800;margin:0 0 12px;letter-spacing:.02em;}
+.foot-col ul{list-style:none;margin:0;padding:0;}
+.foot-col li{margin-bottom:8px;}
+.foot-col a{color:#a9c1d4;}
+.foot-col a:hover{color:#57c7ff;}
+.foot-bottom{
+  margin-top:32px;padding-top:18px;border-top:1px solid #22405a;
+  display:flex;flex-wrap:wrap;gap:12px;font-size:12.3px;color:#7e9ab0;
+}
+.foot-bottom span{margin-right:auto;}
+.foot-bottom a{color:#8ba7bd;}
+.foot-bottom a:hover{color:#57c7ff;}
+
+/* ============ 浮动控件 & Toast ============ */
+.to-top{
+  position:fixed;right:20px;bottom:22px;z-index:150;
+  width:44px;height:44px;border-radius:12px;border:1px solid #bcd3e4;
+  background:#fff;color:var(--blue-deep);font-size:17px;font-weight:900;
+  box-shadow:0 8px 20px rgba(18,56,92,.2);display:none;place-items:center;
+}
+.to-top.show{display:grid;}
+.toast{
+  position:fixed;left:50%;bottom:84px;transform:translate(-50%,14px);
+  background:#153d64;color:#eaf6ff;padding:10px 20px;border-radius:999px;
+  font-size:13.5px;font-weight:600;box-shadow:0 10px 26px rgba(10,32,56,.34);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 加字动画 */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px;}
+  .focus-grid{grid-template-columns:minmax(0,1fr);}
+  .analysis{grid-template-columns:minmax(0,1fr);}
+  .author-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .comment-layout{grid-template-columns:minmax(0,1fr);}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .partner-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (max-width:820px){
+  nav.main-nav{display:none;}
+  .menu-toggle{display:grid;place-items:center;margin-left:auto;}
+  .head-inner .search-box input{width:150px;}
+  .head-tools .btn-ghost{display:none;}
+  .rank-wrap{grid-template-columns:minmax(0,1fr);}
+  .faq-wrap{grid-template-columns:minmax(0,1fr);}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:132px;}
+  .hero{padding:30px 0 28px;}
+  .hero-stats{grid-template-columns:minmax(0,1fr);}
+  .hero-stats li{display:flex;align-items:baseline;gap:10px;padding:10px 14px;}
+  .hero-stats .num{font-size:20px;}
+  .hero-stats .lbl{margin-top:0;}
+  section.block{padding:32px 0;}
+  .video-grid,.index-grid,.author-grid,.topic-grid,.partner-grid{grid-template-columns:minmax(0,1fr);}
+  .rec-item{grid-template-columns:minmax(0,1fr);}
+  .rec-actions{justify-content:flex-start;}
+  .head-inner{gap:10px;padding:10px 0;}
+  .search-box input{width:130px;}
+  .foot-grid{grid-template-columns:minmax(0,1fr);gap:24px;}
+  .notice-bar .wrap{font-size:12px;gap:8px;}
+  .notice-text{white-space:normal;line-height:1.5;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ================= S1 公告条 + 页头（吸顶） ================= -->
+<div class="sticky-head">
+  <div class="notice-bar" id="noticeBar">
+    <div class="wrap">
+      <span class="notice-badge">官方发布</span>
+      <span class="notice-text">
+        <b>新增</b>「日区流畅播放·字幕校准合辑」已上线 12 集 ｜ <b>报名</b> 冬季字幕挑战赛 11 月 30 日截止 ｜ <b>更新</b> 高清播放器 v3.6 支持多轨字幕切换
+      </span>
+      <button class="notice-close" id="noticeClose" aria-label="关闭公告">✕</button>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="字幕在日本不卡免费完整 官方网站首页">
+        <span class="brand-mark">字日</span>
+        <span class="brand-name">字幕在日本不卡免费完整
+          <small>官方视频门户 · OFFICIAL</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频流</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#faq">帮助</a></li>
+        </ul>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索字幕 / 日区 / 播放…" aria-label="站内搜索">
+          <span class="sicon">⌕</span>
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="btn-ghost" id="submitBtn" type="button">投稿入口</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频流</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ================= S2 品牌首屏（6:4 大幅图文） ================= -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">官方网站 · 字幕流畅播放品牌</p>
+      <h1 id="heroTitle">字幕在日本不卡免费完整</h1>
+      <p class="h1-sub">让每一帧画面，都有被看懂的温度</p>
+      <p class="hero-intro">
+        作为深耕视频字幕与播放体验的<strong>企业</strong>，我们围绕「字幕在日本不卡免费完整」打造专业视频内容<strong>平台</strong>：
+        以原创字幕工程、高清流畅分发与社区共创为核心，持续运营面向日语影像爱好者、字幕创作者与内容团队的高品质内容生态。
+        从字幕时间轴校准到多轨播放适配，让观看这件事更轻松、更值得信赖。
+      </p>
+
+      <ul class="hero-stats">
+        <li>
+          <div class="num" data-count="12800">0<small>+</small></div>
+          <div class="lbl">校对完成的字幕条目</div>
+        </li>
+        <li>
+          <div class="num" data-count="96">0<small>%</small></div>
+          <div class="lbl">流畅播放率 · 日区分发</div>
+        </li>
+        <li>
+          <div class="num" data-count="340">0<small>+</small></div>
+          <div class="lbl">签约内容创作者</div>
+        </li>
+      </ul>
+
+      <div class="hero-actions">
+        <a class="btn-solid" href="#videos">观看精品内容</a>
+        <a class="btn-ghost" href="#analysis">了解字幕工艺</a>
+        <a class="btn-ghost" href="#authors">认识创作者</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="frame">
+        <!-- 首屏主视觉：演播室字幕工作台 SVG -->
+        <svg viewBox="0 0 640 460" role="img" aria-label="字幕工程工作台主视觉：多轨字幕时间轴与播放器界面">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d2b47"/>
+              <stop offset="0.55" stop-color="#174a74"/>
+              <stop offset="1" stop-color="#1d8cb8"/>
+            </linearGradient>
+            <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#12395b"/>
+              <stop offset="1" stop-color="#0c2740"/>
+            </linearGradient>
+            <linearGradient id="line1" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#57c7ff"/>
+              <stop offset="1" stop-color="#a9e3ff"/>
+            </linearGradient>
+            <linearGradient id="line2" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ffcf6b"/>
+              <stop offset="1" stop-color="#ffe6ae"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="460" fill="url(#sky)"/>
+          <circle cx="540" cy="72" r="120" fill="#2ba0cf" opacity="0.16"/>
+          <circle cx="86" cy="404" r="150" fill="#0a1f34" opacity="0.35"/>
+
+          <!-- 播放器主体 -->
+          <rect x="42" y="52" width="556" height="298" rx="16" fill="url(#panel)" stroke="#2f6c95" stroke-width="1.4"/>
+          <rect x="42" y="52" width="556" height="34" rx="16" fill="#0c2740"/>
+          <rect x="42" y="70" width="556" height="16" fill="#0c2740"/>
+          <circle cx="66" cy="69" r="5" fill="#ff7a6b"/>
+          <circle cx="84" cy="69" r="5" fill="#ffcf6b"/>
+          <circle cx="102" cy="69" r="5" fill="#6fe3a7"/>
+          <text x="126" y="74" font-size="12" fill="#8fb6d2" font-family="sans-serif">subtitle-lab · 日区播放预览</text>
+
+          <!-- 画面区 -->
+          <rect x="66" y="104" width="348" height="176" rx="9" fill="#0a1e30" stroke="#295d80"/>
+          <path d="M96 246 L152 176 L196 214 L252 152 L312 236 L360 198 L384 222 L384 260 L96 260 Z" fill="#1d4d70" opacity="0.85"/>
+          <circle cx="330" cy="146" r="20" fill="#ffcf6b" opacity="0.85"/>
+          <rect x="86" y="238" width="240" height="30" rx="6" fill="#08192a" opacity="0.86"/>
+          <text x="98" y="258" font-size="14" fill="#eaf6ff" font-family="sans-serif">字幕在此处逐句呈现 · 多轨可切换</text>
+
+          <!-- 右侧轨道面板 -->
+          <rect x="428" y="104" width="150" height="246" rx="9" fill="#0f304c" stroke="#295d80"/>
+          <text x="442" y="126" font-size="11" fill="#8fb6d2" font-family="sans-serif">字幕轨道</text>
+          <rect x="442" y="138" width="122" height="12" rx="6" fill="url(#line1)"/>
+          <rect x="442" y="160" width="96" height="12" rx="6" fill="#57c7ff" opacity="0.55"/>
+          <rect x="442" y="182" width="112" height="12" rx="6" fill="url(#line2)"/>
+          <rect x="442" y="204" width="78" height="12" rx="6" fill="#ffcf6b" opacity="0.5"/>
+          <rect x="442" y="236" width="122" height="1.4" fill="#295d80"/>
+          <text x="442" y="258" font-size="11" fill="#8fb6d2" font-family="sans-serif">音轨 / 时间轴</text>
+          <path d="M442 282 h122" stroke="#3d7ba3" stroke-width="1.2"/>
+          <path d="M442 282 v-26 M482 282 v-34 M522 282 v-18 M562 282 v-30" stroke="#57c7ff" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="502" cy="262" r="6" fill="#ffcf6b"/>
+          <rect x="442" y="308" width="122" height="24" rx="6" fill="#1f5f99"/>
+          <text x="466" y="324" font-size="11" fill="#eaf6ff" font-family="sans-serif">流畅播放中</text>
+
+          <!-- 底部控制条 -->
+          <rect x="66" y="298" width="512" height="34" rx="8" fill="#0a2136"/>
+          <circle cx="88" cy="315" r="10" fill="#57c7ff"/>
+          <path d="M84 309 l12 6 -12 6 z" fill="#0a2136"/>
+          <rect x="112" y="312" width="330" height="6" rx="3" fill="#1f4f72"/>
+          <rect x="112" y="312" width="206" height="6" rx="3" fill="url(#line1)"/>
+          <circle cx="318" cy="315" r="7" fill="#eaf6ff"/>
+          <text x="466" y="319" font-size="11" fill="#8fb6d2" font-family="sans-serif">1080P · 简体/日文</text>
+
+          <!-- 浮动卡片 -->
+          <rect x="410" y="384" width="196" height="52" rx="11" fill="#eaf6ff"/>
+          <text x="426" y="406" font-size="12" font-weight="bold" fill="#153d64" font-family="sans-serif">字幕校准 · 三轨对齐</text>
+          <text x="426" y="424" font-size="11" fill="#4b6f8c" font-family="sans-serif">延迟 0.02s 以内</text>
+          <rect x="46" y="384" width="180" height="52" rx="11" fill="#153d64" stroke="#2f6c95"/>
+          <text x="62" y="406" font-size="12" font-weight="bold" fill="#ffcf6b" font-family="sans-serif">连续播放 96% </text>
+          <text x="62" y="424" font-size="11" fill="#9dc4dd" font-family="sans-serif">加载速度行业领先</text>
+        </svg>
+      </div>
+      <div class="hero-tag">
+        <span class="dot"></span>
+        <span>官方实时数据：<b>今日新增 86 条</b> 校对字幕 · 平均加载 0.9s</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S3 焦点内容 + 文字推荐 ================= -->
+<section class="block" id="focus" aria-labelledby="focusTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="focusTitle">焦点推荐 <span>· 本周必看</span></h2>
+      <p>围绕「字幕在日本不卡免费完整」精选的重点内容，均由官方团队与签约创作者共同打磨。</p>
+      <a class="sec-more" href="#videos">查看全部视频 →</a>
+    </div>
+
+    <div class="focus-grid">
+      <!-- 重点大图 -->
+      <article class="card focus-main reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="日区流畅播放实测专题封面：多设备同步播放与字幕时间轴对照">
+            <defs>
+              <linearGradient id="fc1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0e2b46"/>
+                <stop offset="1" stop-color="#1c6f97"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#fc1)"/>
+            <circle cx="96" cy="70" r="88" fill="#57c7ff" opacity="0.14"/>
+            <rect x="52" y="82" width="270" height="164" rx="11" fill="#0a2033" stroke="#3a7ea8"/>
+            <rect x="70" y="100" width="234" height="106" rx="6" fill="#123f5e"/>
+            <path d="M86 188 l44-46 34 30 42-54 50 56 28-24 24 38 z" fill="#2a7ba6" opacity="0.85"/>
+            <rect x="70" y="214" width="168" height="26" rx="5" fill="#ffcf6b"/>
+            <text x="80" y="232" font-size="12" font-weight="bold" fill="#3a2a08" font-family="sans-serif">字幕同步 · 无卡顿</text>
+            <rect x="356" y="60" width="230" height="120" rx="10" fill="#0d334e" stroke="#3a7ea8"/>
+            <text x="372" y="84" font-size="12" fill="#9dc4dd" font-family="sans-serif">播放缓冲曲线</text>
+            <path d="M372 150 L410 122 L448 136 L486 108 L524 128 L562 112" stroke="#57c7ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+            <circle cx="562" cy="112" r="5" fill="#ffcf6b"/>
+            <rect x="356" y="198" width="230" height="84" rx="10" fill="#0d334e" stroke="#3a7ea8"/>
+            <text x="372" y="222" font-size="12" fill="#9dc4dd" font-family="sans-serif">字幕轨 · 中 / 日 / 双语</text>
+            <rect x="372" y="236" width="150" height="10" rx="5" fill="#57c7ff"/>
+            <rect x="372" y="254" width="110" height="10" rx="5" fill="#ffcf6b" opacity="0.8"/>
+            <rect x="52" y="272" width="534" height="1.6" fill="#2f6c95"/>
+            <text x="52" y="300" font-size="12" fill="#9dc4dd" font-family="sans-serif">实测设备：桌面 · 移动 · 电视大屏 · 平板</text>
+          </svg>
+        </div>
+        <div class="focus-body">
+          <div class="tag-row">
+            <span class="tag">深度测评</span>
+            <span class="tag amber">日区播放</span>
+            <span class="tag">官方首发</span>
+          </div>
+          <h3>「字幕在日本不卡免费完整」实测：四端播放延迟与字幕对齐全记录</h3>
+          <p>我们用两周时间，在桌面、移动、平板与大屏四类设备上完成 60 组播放测试，记录缓冲曲线、字幕延迟与音画同步数据，并给出普通用户也能照做的优化建议。这是官方发布的年度重点测评内容。</p>
+          <div class="meta-line">
+            <span>作者：<b>字幕工程组</b></span>
+            <span>播放 <b>42.6万</b></span>
+            <span>点赞 <b>1.9万</b></span>
+            <span>收藏 <b>8600</b></span>
+          </div>
+          <div class="v-btns" style="margin-top:14px;">
+            <button class="icon-btn like-btn" data-base="19000" type="button">👍 点赞 <span class="c">1.9万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="btn-solid" type="button" style="padding:6px 15px;font-size:12.5px;">立即观看</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 文字推荐 4 条 -->
+      <ul class="rec-list">
+        <li class="rec-item reveal">
+          <div class="rec-inner">
+            <span class="idx">01</span>
+            <div>
+              <h3>多轨字幕怎么读更省力：双语切换的 5 个实用技巧</h3>
+              <p>教程干货 · 从字号、行距到断句原则，把「看懂」变成「看得舒服」。</p>
+            </div>
+          </div>
+          <div class="rec-actions">
+            <button class="icon-btn like-btn" data-base="6400" type="button">👍 <span class="c">6400</span></button>
+            <button class="icon-btn fav-btn" type="button">☆</button>
+          </div>
+        </li>
+        <li class="rec-item reveal">
+          <div class="rec-inner">
+            <span class="idx">02</span>
+            <div>
+              <h3>创作者访谈：把一句日语台词翻译成三种情绪</h3>
+              <p>人物访谈 · 与字幕译者「小野」聊时间轴细节与母语感表达。</p>
+            </div>
+          </div>
+          <div class="rec-actions">
+            <button class="icon-btn like-btn" data-base="3820" type="button">👍 <span class="c">3820</span></button>
+            <button class="icon-btn fav-btn" type="button">☆</button>
+          </div>
+        </li>
+        <li class="rec-item reveal">
+          <div class="rec-inner">
+            <span class="idx">03</span>
+            <div>
+              <h3>日区影像幕后：一次字幕交付要走完的 7 道工序</h3>
+              <p>创作幕后 · 从听译、打轴、校对到压制，完整还原工业化流程。</p>
+            </div>
+          </div>
+          <div class="rec-actions">
+            <button class="icon-btn like-btn" data-base="5210" type="button">👍 <span class="c">5210</span></button>
+            <button class="icon-btn fav-btn" type="button">☆</button>
+          </div>
+        </li>
+        <li class="rec-item reveal">
+          <div class="rec-inner">
+            <span class="idx">04</span>
+            <div>
+              <h3>夜航城市：一段没有台词也完整的影像记录</h3>
+              <p>治愈影像 · 城市探索 · 用环境声与画面讲述在地文化。</p>
+            </div>
+          </div>
+          <div class="rec-actions">
+            <button class="icon-btn like-btn" data-base="2980" type="button">👍 <span class="c">2980</span></button>
+            <button class="icon-btn fav-btn" type="button">☆</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S3 视频流（两列卡片） ================= -->
+<section class="block tint" id="videos" aria-labelledby="videosTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="videosTitle">热门视频流 <span>· 两列精选</span></h2>
+      <p>平台每周更新原创与正版内容，主题覆盖经验分享、深度测评、城市探索与创作幕后。</p>
+      <a class="sec-more" href="#topics">进入专题 →</a>
+    </div>
+
+    <div class="video-grid">
+      <article class="card video-card reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="视频封面：日区网络波动下的字幕播放稳定性实测图表">
+            <defs>
+              <linearGradient id="v1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#123d5b"/>
+                <stop offset="1" stop-color="#1b7fa6"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#v1)"/>
+            <path d="M0 300 Q120 220 240 268 T480 236 T640 292 V360 H0 Z" fill="#0b2438" opacity="0.7"/>
+            <g stroke="#3f8cb5" stroke-width="1" opacity="0.5">
+              <path d="M60 80 h520 M60 140 h520 M60 200 h520 M60 260 h520"/>
+            </g>
+            <path d="M60 250 L140 200 L210 232 L290 160 L360 196 L440 128 L520 172 L580 142" stroke="#57c7ff" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+            <circle cx="580" cy="142" r="7" fill="#ffcf6b"/>
+            <rect x="76" y="284" width="180" height="34" rx="8" fill="#eaf6ff"/>
+            <text x="92" y="306" font-size="13" font-weight="bold" fill="#153d64" font-family="sans-serif">缓冲时间 &lt; 1s</text>
+          </svg>
+          <span class="play-dot">▶</span>
+        </div>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">深度测评</span><span class="tag amber">流畅播放</span></div>
+          <h3>弱网环境也不卡：字幕在日本免费完整播放的 6 项调优</h3>
+          <p class="v-desc">从码率自适应到预加载策略，逐项拆解播放器如何保证字幕轨与画面同步，附实测数据表。</p>
+          <div class="v-stats">
+            <span>播放 <b>28.4万</b></span><span>点赞 <b>1.2万</b></span><span>收藏 <b>5400</b></span>
+          </div>
+          <div class="v-btns">
+            <button class="icon-btn like-btn" data-base="12000" type="button">👍 <span class="c">1.2万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card video-card reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="视频封面：字幕时间轴手感与滚轴刻度特写">
+            <defs>
+              <linearGradient id="v2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#133650"/>
+                <stop offset="1" stop-color="#0c2236"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#v2)"/>
+            <g stroke="#2f6c95" stroke-width="2">
+              <path d="M60 180 H580"/>
+            </g>
+            <g stroke="#57c7ff" stroke-width="2.6" stroke-linecap="round">
+              <path d="M100 180 v-26"/><path d="M160 180 v-40"/><path d="M220 180 v-18"/>
+              <path d="M280 180 v-48"/><path d="M340 180 v-30"/><path d="M400 180 v-52"/>
+              <path d="M460 180 v-22"/><path d="M520 180 v-38"/>
+            </g>
+            <rect x="252" y="82" width="104" height="52" rx="8" fill="#ffcf6b"/>
+            <text x="266" y="114" font-size="15" font-weight="bold" fill="#3a2a08" font-family="sans-serif">0.02s 对齐</text>
+            <circle cx="304" cy="180" r="11" fill="#eaf6ff"/>
+            <circle cx="304" cy="180" r="4" fill="#153d64"/>
+            <text x="60" y="236" font-size="13" fill="#9dc4dd" font-family="sans-serif">打轴 · 校准 · 复核 —— 一个字幕工程的三次呼吸</text>
+            <rect x="60" y="264" width="240" height="8" rx="4" fill="#1f4f72"/>
+            <rect x="60" y="264" width="168" height="8" rx="4" fill="#57c7ff"/>
+          </svg>
+          <span class="play-dot">▶</span>
+        </div>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">教程干货</span><span class="tag">字幕工程</span></div>
+          <h3>从零学打轴：让字幕贴合语音的 4 个节奏判断</h3>
+          <p class="v-desc">听译之后最关键的一步，是让字幕在正确的呼吸点出现。本集用三段真实素材演示判断方法。</p>
+          <div class="v-stats">
+            <span>播放 <b>16.8万</b></span><span>点赞 <b>8600</b></span><span>收藏 <b>4100</b></span>
+          </div>
+          <div class="v-btns">
+            <button class="icon-btn like-btn" data-base="8600" type="button">👍 <span class="c">8600</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card video-card reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="视频封面：城市夜色中的影像采风与街景层叠构图">
+            <defs>
+              <linearGradient id="v3" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1b2340"/>
+                <stop offset="1" stop-color="#37457a"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#v3)"/>
+            <circle cx="500" cy="92" r="42" fill="#ffcf6b" opacity="0.9"/>
+            <g fill="#0e1526">
+              <rect x="40" y="188" width="80" height="172"/><rect x="132" y="150" width="66" height="210"/>
+              <rect x="210" y="214" width="92" height="146"/><rect x="314" y="168" width="72" height="192"/>
+              <rect x="398" y="206" width="104" height="154"/><rect x="514" y="176" width="86" height="184"/>
+            </g>
+            <g fill="#ffcf6b" opacity="0.8">
+              <rect x="54" y="206" width="10" height="12"/><rect x="78" y="240" width="10" height="12"/>
+              <rect x="148" y="182" width="10" height="12"/><rect x="228" y="238" width="10" height="12"/>
+              <rect x="332" y="196" width="10" height="12"/><rect x="424" y="228" width="10" height="12"/>
+              <rect x="534" y="200" width="10" height="12"/>
+            </g>
+            <path d="M0 360 L120 292 L260 330 L400 286 L520 316 L640 280 V360 Z" fill="#141d33"/>
+          </svg>
+          <span class="play-dot">▶</span>
+        </div>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">城市探索</span><span class="tag amber">治愈影像</span></div>
+          <h3>夜色里的车站与便利店：三十分钟在地文化散步</h3>
+          <p class="v-desc">不用旁白，也能看懂一座城市。请戴上耳机，跟随环境声走完这段安静的路。</p>
+          <div class="v-stats">
+            <span>播放 <b>9.6万</b></span><span>点赞 <b>5200</b></span><span>收藏 <b>2600</b></span>
+          </div>
+          <div class="v-btns">
+            <button class="icon-btn like-btn" data-base="5200" type="button">👍 <span class="c">5200</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card video-card reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="视频封面：创作者剪辑台的多屏工作界面与字幕条">
+            <defs>
+              <linearGradient id="v4" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2a3b30"/>
+                <stop offset="1" stop-color="#4d6b52"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#v4)"/>
+            <rect x="56" y="62" width="300" height="180" rx="10" fill="#101d16" stroke="#7caa8b"/>
+            <rect x="74" y="80" width="264" height="118" rx="6" fill="#22382a"/>
+            <path d="M88 176 l40-40 32 28 40-46 44 50 32-26 24 34 z" fill="#4f8761"/>
+            <rect x="74" y="206" width="200" height="20" rx="5" fill="#ffcf6b"/>
+            <text x="84" y="221" font-size="11" font-weight="bold" fill="#3a2a08" font-family="sans-serif">剪辑 · 字幕预演</text>
+            <rect x="380" y="62" width="204" height="84" rx="9" fill="#12241a" stroke="#7caa8b"/>
+            <text x="396" y="86" font-size="11" fill="#bcdcc6" font-family="sans-serif">素材库</text>
+            <g fill="#7caa8b">
+              <rect x="396" y="98" width="44" height="28" rx="4"/><rect x="448" y="98" width="44" height="28" rx="4" fill="#ffcf6b"/>
+              <rect x="500" y="98" width="44" height="28" rx="4"/>
+            </g>
+            <rect x="380" y="162" width="204" height="80" rx="9" fill="#12241a" stroke="#7caa8b"/>
+            <text x="396" y="186" font-size="11" fill="#bcdcc6" font-family="sans-serif">导出队列 · 2 项</text>
+            <rect x="396" y="198" width="150" height="8" rx="4" fill="#3f6b4c"/>
+            <rect x="396" y="198" width="104" height="8" rx="4" fill="#ffcf6b"/>
+            <rect x="56" y="270" width="528" height="1.6" fill="#7caa8b" opacity="0.55"/>
+            <text x="56" y="300" font-size="12" fill="#bcdcc6" font-family="sans-serif">一个人的创作幕后，也有工业级的交付标准。</text>
+          </svg>
+          <span class="play-dot">▶</span>
+        </div>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">创作幕后</span><span class="tag">人物访谈</span></div>
+          <h3>一个人做字幕的三百天：独立创作者的日常记录</h3>
+          <p class="v-desc">从第一次打轴到被平台推荐，她把每天的两小时拆成听、记、校、发四步，也把生活重新排了序。</p>
+          <div class="v-stats">
+            <span>播放 <b>7.3万</b></span><span>点赞 <b>4100</b></span><span>收藏 <b>2100</b></span>
+          </div>
+          <div class="v-btns">
+            <button class="icon-btn like-btn" data-base="4100" type="button">👍 <span class="c">4100</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S4 关键词深度解析（800+字） ================= -->
+<section class="block" id="analysis" aria-labelledby="analysisTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="analysisTitle">关键词深度解析 <span>· 从播放到理解</span></h2>
+      <p>为什么「字幕在日本不卡免费完整」值得被认真对待？我们把它拆成播放、字幕、社区三件事来讲清楚。</p>
+    </div>
+
+    <div class="analysis">
+      <article class="analysis-article reveal">
+        <h3>一、先把“不卡”讲清楚：流畅播放不是运气，是系统工程</h3>
+        <p>很多人把“不卡”理解成网络好，其实它是一整套工程协作的结果。作为持续运营视频内容的<strong>企业</strong>，我们在「字幕在日本不卡免费完整」这条产品线上，把播放拆成四个关键环节：接入层的节点调度、传输层的码率自适应、解码层的硬件加速，以及渲染层与字幕轨的同步。任何一个环节慢了半拍，用户感受到的都是同一件事——画面停顿、字幕落后，或者声音和口型对不上。</p>
+        <p>为此，平台建立了分区域的播放质量看板：每秒采样缓冲时长、首帧时间与丢帧率，并在日区分发场景中做专门的链路优化。官方发布的数据显示，常规内容的首帧加载稳定在 1 秒以内，字幕轨的延迟控制在 0.02 秒级别。这个数字听起来很小，但对观看双语内容的用户来说，它决定了你是“看字幕”还是“追字幕”。同时，我们对播放器做了预加载与降级策略：网络波动时先保画面连贯，再逐级恢复清晰度，避免出现声音正常、画面卡死的割裂感。这些看似枯燥的技术细节，最终都指向同一个体验目标——让「完整」两个字名副其实。</p>
+        <p>值得一提的是，免费并不等于降低标准。平台对正版与原创内容采用统一的播放基线，热门内容会获得更高的分发优先级，但基础画质与字幕轨完整性不打折扣。对用户而言，这意味着不必在“免费”和“高清”之间二选一；对创作者而言，则意味着作品被观看的机会更公平。</p>
+
+        <h3>二、字幕是内容的第二语言：从听译到时间轴的匠心</h3>
+        <p>如果说播放是骨架，字幕就是内容的第二语言。我们常说「字幕在日本」这件事不只是翻译，更是一次跨语境的转述。平台的字幕工程组把工序拆成听译、打轴、校对、压制四步：听译阶段要求译者先完整看两遍，第一遍抓信息，第二遍抓语气；打轴阶段则要判断每一句的呼吸点和情绪落点，让字幕在正确的时刻出现；校对阶段由第二位成员交叉复核，重点看专有名词、数字和双关语；最后才是压制与多轨封装。</p>
+        <p>这套流程听起来“重”，但它换来了口碑。很多用户在评论区提到，最喜欢的是字幕“不抢戏”——在不该出现的时候绝不提前，在该停留的时候多给半秒。这种分寸感，正是<strong>专业</strong>与业余的分水岭。「字幕在日本不卡免费完整」中的“完整”，在我们内部还有一层含义：不漏句、不跳轴、不做过度意译。遇到方言或文化梗，我们会在评论区或专题页补充说明，而不是把解释硬塞进字幕条里。</p>
+        <p>为了让更多创作者参与，平台提供了字幕模板、时间轴对齐工具与校对清单，并在每个季度开设公开课。我们相信，<strong>内容生态</strong>的厚度来自一个个具体的人，而不是一套标准答案。正因如此，平台上的字幕风格是多元的：有克制冷静的纪录片式，也有轻快活泼的综艺式，还有为听障用户设计的描述性字幕。包容不是口号，而是可被看见的选项。</p>
+
+        <h3>三、从日本到你的屏幕：地域影像与在地文化的转译</h3>
+        <p>「在日本」这三个字，意味着内容有明确的地域背景。城市探索、在地文化、生活方式类影像，天然带有环境声、街景和口音，这些元素很难只靠文字传达。平台的做法是：保留环境声，用字幕补充必要信息，把“翻译”变成“转译”。比如一段深夜车站的散步影像，字幕只标注站名与时间，其余交给画面和声音；而一篇关于便利店文化的短片，则会在关键处加注背景说明，帮助不了解当地的观众理解语境。</p>
+        <p>这种处理方式也与我们的<strong>品牌故事</strong>有关。平台起步于一群影像爱好者的字幕协作，最早只是为一个深夜节目做时间轴，后来逐渐扩展到旅行见闻、手作 DIY、音乐现场与城市影像。我们始终认为，地域内容的价值不在于“打卡”，而在于让人看到另一种日常。因此，官方团队会定期与本地创作者合作，推出城市影像企划，并在专题页公开拍摄地点、设备与后期思路，鼓励更多人上传自己的版本。</p>
+        <p>从结果看，这种开放策略带来了正向循环：创作者愿意分享幕后，观众愿意留下长评，社区里逐渐形成“看完再讨论”的氛围。对于一个视频<strong>平台</strong>来说，这比单纯的播放量更值得<strong>信赖</strong>。</p>
+
+        <h3>四、社区如何持续生长：让爱好者变成共建者</h3>
+        <p>一个社区能否持续运营，关键看它有没有给普通人留位置。「字幕在日本不卡免费完整」的社区设计围绕三件事展开：看得懂、做得了、被看见。看得懂，是字幕与播放体验的基本盘；做得了，是提供低门槛的投稿与协作工具；被看见，则依赖推荐机制与专题策划，让新人的作品也有机会进入焦点位。</p>
+        <p>我们设置了季度主题挑战，比如“冬季字幕挑战赛”，参与者可以用同一段素材提交不同风格的字幕版本，由社区投票与专业评审共同选出优秀作品。比赛之外，还有常态化的“创作灵感”栏目，提供脚本结构、标题建议与剪辑思路；以及“企业动态”栏目，公开产品更新与规则调整，接受反馈。这些机制看起来琐碎，但它们共同构成了<strong>持续运营</strong>的底座。</p>
+        <p>更重要的是边界感。平台对搬运、盗用与恶意刷量保持明确的处理规则，并在 FAQ 中公开说明。我们相信，<strong>用户至上</strong>不是讨好，而是把规则讲清楚、把体验做扎实、把创作者的权利保护好。当这些基础工作做到位，「字幕在日本不卡免费完整」就不再只是一句搜索词，而是一个可以被反复访问、值得<strong>收藏</strong>的内容社区。</p>
+      </article>
+
+      <aside class="analysis-side">
+        <div class="side-card reveal">
+          <h3>关键数据速览</h3>
+          <div class="kv"><span>字幕平均延迟</span><b>0.02s</b></div>
+          <div class="kv"><span>首帧加载</span><b>&lt; 1.0s</b></div>
+          <div class="kv"><span>多轨字幕支持</span><b>中 / 日 / 双语</b></div>
+          <div class="kv"><span>周更新内容</span><b>36 条</b></div>
+          <div class="kv"><span>签约创作者</span><b>340+</b></div>
+        </div>
+
+        <div class="side-visual reveal">
+          <svg viewBox="0 0 400 240" role="img" aria-label="字幕轨与播放进度对照示意图">
+            <rect width="400" height="240" fill="#eaf6ff"/>
+            <rect x="24" y="26" width="352" height="60" rx="8" fill="#153d64"/>
+            <rect x="38" y="44" width="150" height="8" rx="4" fill="#57c7ff"/>
+            <rect x="38" y="60" width="96" height="8" rx="4" fill="#ffcf6b"/>
+            <text x="38" y="80" font-size="10" fill="#9dc4dd" font-family="sans-serif">画面轨 · 字幕轨</text>
+            <rect x="24" y="104" width="352" height="1.6" fill="#bcd3e4"/>
+            <g stroke="#1f5f99" stroke-width="2.2" stroke-linecap="round">
+              <path d="M48 128 v-14"/><path d="M92 128 v-22"/><path d="M136 128 v-10"/>
+              <path d="M180 128 v-26"/><path d="M224 128 v-16"/><path d="M268 128 v-30"/>
+              <path d="M312 128 v-12"/><path d="M356 128 v-20"/>
+            </g>
+            <circle cx="268" cy="112" r="6" fill="#e79a2b"/>
+            <rect x="24" y="150" width="352" height="58" rx="8" fill="#ffffff" stroke="#bcd3e4"/>
+            <text x="40" y="172" font-size="11" fill="#3c4d61" font-family="sans-serif">字幕条示例：</text>
+            <text x="40" y="192" font-size="12" fill="#153d64" font-family="sans-serif">“下一站，请提前准备下车。”</text>
+            <text x="40" y="208" font-size="10" fill="#6b7c90" font-family="sans-serif">日文原句在上，中文译注在下 · 双语可切换</text>
+          </svg>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S4 专题 / 企划 ================= -->
+<section class="block tint" id="topics" aria-labelledby="topicsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="topicsTitle">专题企划 <span>· 持续更新中</span></h2>
+      <p>以「字幕在日本不卡免费完整」为核心，平台自制的三组企划正在连载，欢迎订阅追更。</p>
+      <a class="sec-more" href="#videos">回顾往期 →</a>
+    </div>
+
+    <div class="topic-grid">
+      <article class="card topic-card reveal">
+        <div class="t-top">
+          <span class="topic-no">01</span>
+          <span class="topic-status">更新至 12 集</span>
+        </div>
+        <h3>日区流畅播放实验室</h3>
+        <p class="t-desc">用可复现的测试方法，记录不同设备与网络环境下的字幕播放表现。</p>
+        <ol>
+          <li>四端播放延迟对照与结论</li>
+          <li>弱网环境下的缓冲策略实测</li>
+          <li>多轨字幕切换的稳定性记录</li>
+        </ol>
+      </article>
+
+      <article class="card topic-card reveal">
+        <div class="t-top">
+          <span class="topic-no">02</span>
+          <span class="topic-status">更新至 8 集</span>
+        </div>
+        <h3>字幕译者的十二时辰</h3>
+        <p class="t-desc">走进译者的工作日常，看一句台词如何被反复推敲到“刚好”。</p>
+        <ol>
+          <li>听译第一遍：先抓住什么</li>
+          <li>打轴现场：呼吸点的判断</li>
+          <li>二次校对：那些被改掉的词</li>
+        </ol>
+      </article>
+
+      <article class="card topic-card reveal">
+        <div class="t-top">
+          <span class="topic-no">03</span>
+          <span class="topic-status">长期连载</span>
+        </div>
+        <h3>城市影像散步地图</h3>
+        <p class="t-desc">没有旁白也完整。用环境声与字幕注释，记录在地生活的细节。</p>
+        <ol>
+          <li>深夜车站：三十分钟环境声记录</li>
+          <li>便利店的一天：从清晨到零点</li>
+          <li>河堤与桥：城市边缘的慢风景</li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S5 创作者矩阵（小型头像 + 简介） ================= -->
+<section class="block" id="authors" aria-labelledby="authorsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="authorsTitle">创作者矩阵 <span>· 官方签约名录</span></h2>
+      <p>他们在字幕、影像与叙事之间各有所长，共同构成平台的内容生态。</p>
+      <a class="sec-more" href="#faq">成为创作者 →</a>
+    </div>
+
+    <div class="author-grid">
+      <article class="card author-card reveal">
+        <div class="avatar a1">野</div>
+        <div class="author-main">
+          <h3>小野的译稿本</h3>
+          <div class="author-field">字幕译者 · 双语校准</div>
+          <div class="author-meta">作品 <b>126</b> · 粉丝 <b>8.4万</b></div>
+          <p class="author-bio">从事日语影像字幕工作七年，擅长把口语化台词译得自然不油滑。坚持先看两遍再动笔，认为“不漏句”比“译得漂亮”更重要。</p>
+          <button class="author-more" type="button">查看主页</button>
+        </div>
+      </article>
+
+      <article class="card author-card reveal">
+        <div class="avatar a2">轴</div>
+        <div class="author-main">
+          <h3>老陈打轴</h3>
+          <div class="author-field">时间轴工程 · 流程拆解</div>
+          <div class="author-meta">作品 <b>98</b> · 粉丝 <b>6.1万</b></div>
+          <p class="author-bio">技术流创作者，喜欢用数据讲清楚“为什么卡”。他的打轴教程以步骤清晰著称，附带可下载的检查清单，被不少新人当作入门材料。</p>
+          <button class="author-more" type="button">查看主页</button>
+        </div>
+      </article>
+
+      <article class="card author-card reveal">
+        <div class="avatar a3">航</div>
+        <div class="author-main">
+          <h3>夜航影像</h3>
+          <div class="author-field">城市探索 · 治愈影像</div>
+          <div class="author-meta">作品 <b>74</b> · 粉丝 <b>5.3万</b></div>
+          <p class="author-bio">专注夜间城市与在地文化记录，作品以环境声与长镜头见长。他认为字幕不是解释画面，而是帮观众少分一点心，把注意力还给影像本身。</p>
+          <button class="author-more" type="button">查看主页</button>
+        </div>
+      </article>
+
+      <article class="card author-card reveal">
+        <div class="avatar a4">麦</div>
+        <div class="author-main">
+          <h3>麦穗与字幕</h3>
+          <div class="author-field">生活方式 · 情感故事</div>
+          <div class="author-meta">作品 <b>61</b> · 粉丝 <b>4.7万</b></div>
+          <p class="author-bio">把生活记录拍成一封封短笺，擅长从日常细节切入。她的影像常配手写字幕，节奏缓慢，评论区里常见“看完想去散步”的留言。</p>
+          <button class="author-more" type="button">查看主页</button>
+        </div>
+      </article>
+
+      <article class="card author-card reveal">
+        <div class="avatar a5">声</div>
+        <div class="author-main">
+          <h3>声画实验室</h3>
+          <div class="author-field">深度测评 · 音频工程</div>
+          <div class="author-meta">作品 <b>53</b> · 粉丝 <b>3.9万</b></div>
+          <p class="author-bio">从声音设计角度切入字幕体验，关注音画同步、响度均衡与字幕节奏的配合。栏目风格克制，数据图表是每期的固定配置。</p>
+          <button class="author-more" type="button">查看主页</button>
+        </div>
+      </article>
+
+      <article class="card author-card reveal">
+        <div class="avatar a6">砾</div>
+        <div class="author-main">
+          <h3>砾石放映室</h3>
+          <div class="author-field">创作幕后 · 人物访谈</div>
+          <div class="author-meta">作品 <b>45</b> · 粉丝 <b>3.2万</b></div>
+          <p class="author-bio">喜欢把镜头对准幕后的人，访谈风格松弛真诚。他相信创作过程本身就有力量，因此愿意花时间记录那些不被看到的工序与犹豫。</p>
+          <button class="author-more" type="button">查看主页</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S6 用户评价（评分摘要 + 列表） ================= -->
+<section class="block tint" id="comments" aria-labelledby="commentsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="commentsTitle">用户口碑 <span>· 真实短评</span></h2>
+      <p>来自社区的真实反馈，语气和关注点各不相同，但都指向同一件事：体验值得信赖。</p>
+    </div>
+
+    <div class="comment-layout">
+      <aside class="score-card reveal">
+        <div class="score-big">4.8<small>/5.0</small></div>
+        <div class="stars" aria-label="综合评分 4.8 分">★★★★★</div>
+        <p>基于近三个月 3,682 条社区反馈汇总，覆盖播放流畅度、字幕质量与社区氛围三个维度。</p>
+        <div class="score-bar">
+          <div class="bar-top"><span>播放流畅</span><span>4.9</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:98%"></div></div>
+        </div>
+        <div class="score-bar">
+          <div class="bar-top"><span>字幕质量</span><span>4.8</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:96%"></div></div>
+        </div>
+        <div class="score-bar">
+          <div class="bar-top"><span>社区氛围</span><span>4.6</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:92%"></div></div>
+        </div>
+      </aside>
+
+      <div class="comment-list">
+        <div class="comment-item reveal">
+          <div class="c-head">
+            <span class="c-avatar" style="background:#1f5f99">林</span>
+            <span class="c-name">林间慢放</span>
+            <span class="c-time">11-25</span>
+          </div>
+          <p class="c-text">看双语字幕最怕延迟，这里基本是说完就出，切轨也不闪。晚上躺床上看完一整集没卡过一次，挺难得的。</p>
+          <div class="c-tags"><span>播放流畅</span><span>双语切换</span></div>
+        </div>
+
+        <div class="comment-item reveal">
+          <div class="c-head">
+            <span class="c-avatar" style="background:#a2660c">南</span>
+            <span class="c-name">南岸的猫</span>
+            <span class="c-time">11-24</span>
+          </div>
+          <p class="c-text">字幕组的风格很稳，不抢戏。那集车站散步我看了两遍，第二遍关掉字幕听环境声，又是另一种感觉。</p>
+          <div class="c-tags"><span>字幕质量</span><span>治愈影像</span></div>
+        </div>
+
+        <div class="comment-item reveal">
+          <div class="c-head">
+            <span class="c-avatar" style="background:#2c6e5b">阿</span>
+            <span class="c-name">阿岚做后期</span>
+            <span class="c-time">11-23</span>
+          </div>
+          <p class="c-text">作为同行说句公道话，他们的打轴教程是真的能落地，步骤细到“哪一拍该多留半秒”。跟着做了两期，轴感明显好了。</p>
+          <div class="c-tags"><span>教程干货</span><span>专业</span></div>
+        </div>
+
+        <div class="comment-item reveal">
+          <div class="c-head">
+            <span class="c-avatar" style="background:#6b4a9e">橘</span>
+            <span class="c-name">橘子汽水</span>
+            <span class="c-time">11-22</span>
+          </div>
+          <p class="c-text">最喜欢专题的更新节奏，每周都有新东西，不会点进来发现还是上周那几条。</p>
+          <div class="c-tags"><span>持续更新</span></div>
+        </div>
+
+        <div class="comment-item reveal">
+          <div class="c-head">
+            <span class="c-avatar" style="background:#b0453e">木</span>
+            <span class="c-name">木木不熬夜</span>
+            <span class="c-time">11-21</span>
+          </div>
+          <p class="c-text">说实话最开始是冲着“免费完整”来的，后来留下来的原因是评论区。大家会认真聊内容，不像别处只剩表情包。</p>
+          <div class="c-tags"><span>社区氛围</span><span>真实</span></div>
+        </div>
+
+        <div class="comment-item reveal">
+          <div class="c-head">
+            <span class="c-avatar" style="background:#1e5c73">小</span>
+            <span class="c-name">小满的观影单</span>
+            <span class="c-time">11-20</span>
+          </div>
+          <p class="c-text">手机流量看也不心疼，画质降级以后字幕还是清清楚楚，这点好评。希望搜索能支持按字幕语言筛选。</p>
+          <div class="c-tags"><span>建议</span><span>高清</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S6 图文索引 ================= -->
+<section class="block" id="index" aria-labelledby="indexTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="indexTitle">图文索引 <span>· 可读也可看</span></h2>
+      <p>部分内容同时提供图文版本，便于在碎片时间里快速了解「字幕在日本不卡免费完整」的实践要点。</p>
+    </div>
+
+    <div class="index-grid">
+      <article class="card index-card reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="图文索引封面：字幕样式对照与字号对比排版">
+            <rect width="640" height="360" fill="#eaf6ff"/>
+            <rect x="46" y="42" width="252" height="276" rx="12" fill="#ffffff" stroke="#b9d6e8"/>
+            <rect x="66" y="66" width="120" height="100" rx="8" fill="#123f5e"/>
+            <rect x="66" y="184" width="212" height="12" rx="6" fill="#153d64"/>
+            <rect x="66" y="206" width="168" height="12" rx="6" fill="#57c7ff"/>
+            <rect x="66" y="228" width="196" height="12" rx="6" fill="#d6e4ef"/>
+            <text x="66" y="278" font-size="12" fill="#6b7c90" font-family="sans-serif">字号 · 行距 · 断句</text>
+            <rect x="330" y="42" width="264" height="128" rx="12" fill="#153d64"/>
+            <text x="350" y="78" font-size="13" fill="#9dc4dd" font-family="sans-serif">双语对照视图</text>
+            <rect x="350" y="94" width="180" height="10" rx="5" fill="#57c7ff"/>
+            <rect x="350" y="114" width="130" height="10" rx="5" fill="#ffcf6b"/>
+            <rect x="350" y="134" width="160" height="10" rx="5" fill="#8fb6d2"/>
+            <rect x="330" y="188" width="264" height="130" rx="12" fill="#ffffff" stroke="#b9d6e8"/>
+            <text x="350" y="216" font-size="12" fill="#3c4d61" font-family="sans-serif">校对小贴士</text>
+            <text x="350" y="242" font-size="11.5" fill="#6b7c90" font-family="sans-serif">1. 数字与专名二次核对</text>
+            <text x="350" y="264" font-size="11.5" fill="#6b7c90" font-family="sans-serif">2. 断句优先于字数对齐</text>
+            <text x="350" y="286" font-size="11.5" fill="#6b7c90" font-family="sans-serif">3. 语气词留给声音</text>
+          </svg>
+        </div>
+        <div class="index-body">
+          <div class="tag-row"><span class="tag">实用技巧</span><span class="tag amber">图文版</span></div>
+          <h3>字幕排版对照表：字号、行距与断句的一次梳理</h3>
+          <p>把视频里讲过的排版原则整理成对照图，适合边看边调。附常见错误示例与修正建议。</p>
+          <div class="meta-line"><span>阅读 <b>2.1万</b></span><span>收藏 <b>3200</b></span></div>
+        </div>
+      </article>
+
+      <article class="card index-card reveal">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="图文索引封面：播放器设置步骤与网络环境示意">
+            <rect width="640" height="360" fill="#0f2b42"/>
+            <rect x="48" y="46" width="360" height="200" rx="12" fill="#143d5a" stroke="#2f6c95"/>
+            <rect x="70" y="70" width="316" height="104" rx="8" fill="#0a1f31"/>
+            <path d="M92 152 l46-42 34 30 40-44 44 48 30-24 24 32 z" fill="#2a7ba6"/>
+            <rect x="70" y="188" width="140" height="10" rx="5" fill="#57c7ff"/>
+            <rect x="70" y="208" width="96" height="10" rx="5" fill="#ffcf6b"/>
+            <rect x="432" y="46" width="160" height="200" rx="12" fill="#143d5a" stroke="#2f6c95"/>
+            <text x="448" y="72" font-size="11" fill="#9dc4dd" font-family="sans-serif">播放设置</text>
+            <rect x="448" y="86" width="128" height="22" rx="6" fill="#1f5f99"/>
+            <rect x="448" y="118" width="128" height="22" rx="6" fill="#1f5f99" opacity="0.7"/>
+            <rect x="448" y="150" width="128" height="22" rx="6" fill="#ffcf6b" opacity="0.85"/>
+            <rect x="448" y="182" width="128" height="22" rx="6" fill="#1f5f99" opacity="0.5"/>
+            <text x="48" y="302" font-size="12" fill="#9dc4dd" font-family="sans-serif">三步设置：画质优先 / 字幕轨选择 / 预加载开启</text>
+          </svg>
+        </div>
+        <div class="index-body">
+          <div class="tag-row"><span class="tag">经验分享</span><span class="tag">流畅播放</span></div>
+          <h3>三步设置让播放更稳：画质、字幕轨与预加载</h3>
+          <p>不折腾也能出效果。我们整理了普通用户最值得调的三个设置项，附图文步骤。</p>
+          <div class="meta-line"><span>阅读 <b>1.7万</b></span><span>收藏 <b>2600</b></span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S6 数据榜单 ================= -->
+<section class="block tint" id="rank" aria-labelledby="rankTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="rankTitle">数据榜单 <span>· 口碑与热度</span></h2>
+      <p>榜单按周更新，综合播放、收藏与社区讨论度计算，反映「字幕在日本不卡免费完整」内容的真实受欢迎程度。</p>
+    </div>
+
+    <div class="rank-wrap">
+      <div class="rank-col reveal">
+        <h3>本周热度榜</h3>
+        <ol class="rank-list">
+          <li><span class="rk">1</span><span class="rk-title">弱网环境也不卡：播放调优 6 项实测</span><span class="rk-num">28.4万</span></li>
+          <li><span class="rk">2</span><span class="rk-title">多轨字幕怎么读更省力：5 个实用技巧</span><span class="rk-num">21.6万</span></li>
+          <li><span class="rk">3</span><span class="rk-title">从零学打轴：贴合语音的节奏判断</span><span class="rk-num">16.8万</span></li>
+          <li><span class="rk">4</span><span class="rk-title">夜色里的车站与便利店：城市散步</span><span class="rk-num">9.6万</span></li>
+          <li><span class="rk">5</span><span class="rk-title">一个人做字幕的三百天</span><span class="rk-num">7.3万</span></li>
+        </ol>
+      </div>
+
+      <div class="rank-col reveal">
+        <h3>口碑榜 · 新人榜</h3>
+        <ol class="rank-list">
+          <li><span class="rk">1</span><span class="rk-title">麦穗与字幕 · 生活记录</span><span class="rk-num">口碑 4.9</span></li>
+          <li><span class="rk">2</span><span class="rk-title">夜航影像 · 城市探索</span><span class="rk-num">口碑 4.8</span></li>
+          <li><span class="rk">3</span><span class="rk-title">声画实验室 · 深度测评</span><span class="rk-num">口碑 4.8</span></li>
+          <li><span class="rk">4</span><span class="rk-title">砾石放映室 · 人物访谈</span><span class="rk-num">新人上升</span></li>
+          <li><span class="rk">5</span><span class="rk-title">南岸手作 · 手作 DIY</span><span class="rk-num">新人上升</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S7 辅助区：企业动态 + 合作 + FAQ ================= -->
+<section class="block" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="faqTitle">企业动态与帮助 <span>· 官方发布</span></h2>
+      <p>产品更新、合作进展与常见问题在这里统一公示，规则调整会提前预告。</p>
+    </div>
+
+    <div class="faq-wrap">
+      <div>
+        <div class="rank-col" style="margin-bottom:22px;">
+          <h3>企业动态</h3>
+          <ul class="dyn-list">
+            <li>
+              <span class="dyn-date">11-26</span>
+              <div>
+                <h3>播放器 v3.6 上线：多轨字幕可记忆上次选择</h3>
+                <p>本次更新优化了字幕轨切换逻辑，并新增弱网预加载开关，可在设置中手动开启。</p>
+              </div>
+            </li>
+            <li>
+              <span class="dyn-date">11-23</span>
+              <div>
+                <h3>冬季字幕挑战赛报名进行中</h3>
+                <p>统一素材、多风格提交，社区投票与专业评审各占一半权重，11 月 30 日截止报名。</p>
+              </div>
+            </li>
+            <li>
+              <span class="dyn-date">11-19</span>
+              <div>
+                <h3>官方发布内容质量规范（第二版）</h3>
+                <p>明确字幕完整性与版权要求，补充搬运判定标准，规范已在帮助中心全文公开。</p>
+              </div>
+            </li>
+            <li>
+              <span class="dyn-date">11-15</span>
+              <div>
+                <h3>与三家影像工作室达成内容合作</h3>
+                <p>将在城市影像与在地文化方向联合出品专题，首批内容预计 12 月上线。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="partner-grid">
+          <div class="partner">映像工房<span>内容合作</span></div>
+          <div class="partner">青川影像<span>联合出品</span></div>
+          <div class="partner">北岸字幕社<span>字幕协作</span></div>
+          <div class="partner">慢速放映<span>社区伙伴</span></div>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>「字幕在日本不卡免费完整」具体指什么服务？</summary>
+          <p>这是平台围绕日语影像内容打造的字幕与播放体验服务，包含多轨字幕、流畅播放优化与内容社区三部分。所有公开内容均可免费观看，官方团队与签约创作者共同维护字幕质量与播放稳定性。</p>
+        </details>
+        <details>
+          <summary>观看时字幕出现延迟，如何自行排查？</summary>
+          <p>可先尝试切换画质档位并开启预加载；若使用移动网络，建议在设置中关闭后台自动更新。多数延迟来自网络抖动而非字幕本身，切换线路后通常可以恢复。如仍异常，可通过页面底部的反馈入口提交设备与时间信息。</p>
+        </details>
+        <details>
+          <summary>平台是否支持创作者投稿与字幕协作？</summary>
+          <p>支持。点击页头「投稿入口」即可查看投稿说明与模板。字幕协作者可申请加入校对清单，平台会定期开放协作任务，优秀作品有机会进入焦点推荐位。</p>
+        </details>
+        <details>
+          <summary>内容是否全部为正版或原创？</summary>
+          <p>平台对上线内容执行正版与原创核验，禁止未经授权的搬运。用户如发现疑似侵权内容，可通过反馈入口提交链接与说明，官方会在核实后处理。</p>
+        </details>
+        <details>
+          <summary>如何参加冬季字幕挑战赛？</summary>
+          <p>在公告条或活动页报名，下载统一素材后提交你的字幕版本即可。评审由社区投票与专业评审共同组成，结果会在企业动态中公示，优秀作品将获得首页推荐与创作支持。</p>
+        </details>
+        <details>
+          <summary>能否下载内容离线观看？</summary>
+          <p>部分官方原创内容提供离线缓存功能，具体以内容页标注为准。为保护创作者权益，下载内容仅限个人观看，请勿二次分发。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S7 投稿 / 分享 ================= -->
+<section class="block tint" id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="faq-wrap">
+      <div>
+        <div class="sec-head" style="margin-bottom:16px;border-bottom:0;padding-bottom:0;">
+          <h2 id="joinTitle">投稿与联系 <span>· 一起把内容做好</span></h2>
+        </div>
+        <p style="color:var(--ink-2);font-size:14.5px;margin:0 0 16px;">
+          无论你是字幕译者、影像创作者，还是只想提一条使用建议，我们都欢迎。平台设有专门的协作流程与反馈通道，所有有效反馈都会进入处理队列，并在企业动态中同步进展。
+        </p>
+        <ul style="margin:0 0 18px;padding-left:20px;color:var(--ink-2);font-size:14px;">
+          <li>投稿邮箱：creator@zimu-jp.example（示例地址，仅用于说明）</li>
+          <li>协作方向：字幕校对、时间轴制作、口播文案、影像后期</li>
+          <li>处理周期：一般 3 个工作日内回复初审结果</li>
+        </ul>
+        <div class="hero-actions">
+          <button class="btn-solid" id="submitBtn2" type="button">进入投稿入口</button>
+          <button class="btn-ghost copy-btn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <div class="side-note reveal">
+        <h3>创作灵感 · 本周建议</h3>
+        <p>用同一段 90 秒素材，尝试三种字幕风格：信息优先、情绪优先、注释优先。对比观看体验后，你会更清楚自己的表达习惯。</p>
+        <p style="margin-bottom:0;">标题建议：把“体验”写进标题里，比如“连续看三集之后，我改了这几个设置”。</p>
+        <button class="btn-solid" id="inspireBtn" type="button" style="margin-top:16px;">换一条灵感</button>
+        <p id="inspireText" style="margin-top:12px;font-size:12.5px;color:#a9d6f0;min-height:2.6em;"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= S8 页脚 ================= -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark">字日</span>
+          <span class="brand-name">字幕在日本不卡免费完整<small>官方视频门户 · OFFICIAL</small></span>
+        </div>
+        <p>字幕在日本不卡免费完整官方网站，专注高品质视频播放与字幕工程，持续运营面向创作者与观众的内容社区，以原创、正版与专业为底线。</p>
+      </div>
+
+      <div class="foot-col">
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">热门视频流</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>社区服务</h3>
+        <ul>
+          <li><a href="#authors">创作者名录</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#join">投稿与联系</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h3>关于我们</h3>
+        <ul>
+          <li>企业名称：字幕在日本不卡免费完整（官方）</li>
+          <li>内容方向：字幕工程 · 影像社区</li>
+          <li>版本：v3.6 · 持续运营中</li>
+          <li>反馈：feedback@zimu-jp.example</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 字幕在日本不卡免费完整 官方网站 · 版权所有</span>
+      <a href="#top">回到顶部</a>
+      <span>备案号：示例备案 0000000 号（演示用）</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 浮动控件 -->
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 公告条关闭 ---------- */
+  var noticeBar = document.getElementById('noticeBar');
+  var noticeClose = document.getElementById('noticeClose');
+  if (noticeClose && noticeBar) {
+    noticeClose.addEventListener('click', function(){
+      noticeBar.style.display = 'none';
+    });
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  if (menuToggle && mobileNav) {
+    menuToggle.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '✕' : '☰';
+    });
+    mobileNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mobileNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchTopics = [
+    '字幕在日本不卡免费完整 实测',
+    '日区播放 流畅优化',
+    '双语字幕 时间轴',
+    '打轴教程 入门',
+    '城市探索 治愈影像',
+    '创作者访谈 幕后',
+    '多轨字幕 切换',
+    '弱网播放 缓冲'
+  ];
+  if (searchInput && searchHint) {
+    searchInput.addEventListener('input', function(){
+      var q = searchInput.value.trim();
+      if (!q) {
+        searchHint.classList.remove('show');
+        searchHint.textContent = '';
+        return;
+      }
+      var matched = searchTopics.filter(function(t){
+        return t.indexOf(q) !== -1 || q.indexOf('字') !== -1;
+      });
+      if (!matched.length) matched = searchTopics.slice(0,3);
+      searchHint.innerHTML = '相关结果：' + matched.slice(0,4).map(function(t){
+        return '<div style="padding:3px 0;">· ' + t + '</div>';
+      }).join('') + '<div style="padding-top:5px;color:#1f5f99;font-weight:700;">按回车查看「' + q + '」相关内容</div>';
+      searchHint.classList.add('show');
+    });
+
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') {
+        var q = searchInput.value.trim();
+        searchHint.classList.remove('show');
+        if (q) {
+          showToast('已按「' + q + '」筛选内容（演示反馈）');
+        } else {
+          showToast('请输入搜索关键词');
+        }
+      }
+    });
+
+    document.addEventListener('click', function(e){
+      if (!searchHint.contains(e.target) && e.target !== searchInput) {
+        searchHint.classList.remove('show');
+      }
+    });
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  function formatNum(n){
+    if (n >= 10000) return (n/10000).toFixed(1).replace('.0','') + '万';
+    if (n >= 1000) return (n/1000).toFixed(1).replace('.0','') + 'k';
+    return String(n);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base') || '0', 10);
+    var liked = false;
+    var span = btn.querySelector('.c');
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var val = liked ? base + 1 : base;
+      if (span) span.textContent = formatNum(val);
+      btn.classList.toggle('on', liked);
+      showToast(liked ? '已点赞，谢谢你让好内容被看见' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到你的列表' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyCurrentLink(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    } catch (e) {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', copyCurrentLink);
+  });
+
+  /* ---------- 投稿入口 ---------- */
+  function openSubmit(){
+    showToast('投稿入口已开启：请准备作品说明与联系方式（演示弹窗）');
+    var panel = document.createElement('div');
+    panel.style.cssText = 'position:fixed;inset:0;z-index:400;background:rgba(9,28,46,.55);display:grid;place-items:center;padding:20px;';
+    panel.innerHTML =
+      '<div style="background:#fff;max-width:440px;width:100%;border-radius:16px;padding:26px 24px;box-shadow:0 24px 60px rgba(0,0,0,.3);">' +
+      '<h3 style="margin:0 0 10px;color:#153d64;font-size:18px;">投稿入口 · 官方</h3>' +
+      '<p style="margin:0 0 16px;color:#3c4d61;font-size:14px;line-height:1.8;">请准备：作品简介（150 字内）、字幕或影像文件说明、联系方式。提交后 3 个工作日内反馈初审结果。</p>' +
+      '<label style="display:block;font-size:13px;font-weight:700;color:#3c4d61;margin-bottom:6px;">作品标题</label>' +
+      '<input id="subTitle" type="text" placeholder="例如：城市夜行 · 字幕版" style="width:100%;padding:9px 12px;border:1px solid #dbe3ec;border-radius:9px;font-size:14px;margin-bottom:14px;outline:none;">' +
+      '<div style="display:flex;gap:10px;justify-content:flex-end;">' +
+      '<button type="button" id="subCancel" style="border:1px solid #dbe3ec;background:#f6f9fc;border-radius:9px;padding:8px 16px;font-size:13.5px;font-weight:700;color:#3c4d61;">取消</button>' +
+      '<button type="button" id="subOk" style="border:0;background:linear-gradient(135deg,#1f5f99,#1d9fd1);color:#fff;border-radius:9px;padding:8px 18px;font-size:13.5px;font-weight:700;">提交</button>' +
+      '</div></div>';
+    document.body.appendChild(panel);
+    var input = panel.querySelector('#subTitle');
+    if (input) input.focus();
+    panel.querySelector('#subCancel').addEventListener('click', function(){
+      document.body.removeChild(panel);
+    });
+    panel.querySelector('#subOk').addEventListener('click', function(){
+      var v = input.value.trim();
+      document.body.removeChild(panel);
+      showToast(v ? '已收到投稿「' + v + '」，我们会尽快回复' : '已记录投稿意向，请补充标题后再次提交');
+    });
+    panel.addEventListener('click', function(e){
+      if (e.target === panel) document.body.removeChild(panel);
+    });
+  }
+  var sb1 = document.getElementById('submitBtn');
+  var sb2 = document.getElementById('submitBtn2');
+  if (sb1) sb1.addEventListener('click', openSubmit);
+  if (sb2) sb2.addEventListener('click', openSubmit);
+
+  /* ---------- 作者主页按钮 ---------- */
+  document.querySelectorAll('.author-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.author-card');
+      var name = card ? card.querySelector('h3').textContent : '创作者';
+      showToast('正在打开「' + name + '」的创作者主页（演示）');
+    });
+  });
+
+  /* ---------- 创作灵感切换 ---------- */
+  var inspirations = [
+    '试试把同一段 30 秒画面配两版字幕：一版只留信息，一版只留情绪，对比哪一种更贴近你。',
+    '给每一条字幕找一个“呼吸点”，在不该出现时忍住不写，往往比多写一句更有力。',
+    '把观众可能不懂的专有名词做成评论区补充，而不是塞进字幕条，阅读会更干净。',
+    '用手机竖屏拍一段日常，再为它写三行字幕，练习“少而准”的表达。',
+    '挑一条旧作重新打轴，你会发现节奏感比第一次好很多，这就是可积累的手艺。'
+  ];
+  var inspireText = document.getElementById('inspireText');
+  var inspireBtn = document.getElementById('inspireBtn');
+  var inspirationIndex = 0;
+  if (inspireBtn && inspireText) {
+    inspireBtn.addEventListener('click', function(){
+      inspirationIndex = (inspirationIndex + 1) % inspirations.length;
+      inspireText.textContent = inspirations[inspirationIndex];
+      showToast('已换一条创作灵感');
+    });
+    inspireText.textContent = inspirations[0];
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 520) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 数字滚动 ---------- */
+  var counted = false;
+  function countUp(){
+    if (counted) return;
+    counted = true;
+    document.querySelectorAll('.num[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.querySelector('small');
+      var suffixHTML = suffix ? suffix.outerHTML : '';
+      var start = null;
+      var dur = 1200;
+      function step(ts){
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var ease = 1 - Math.pow(1 - p, 3);
+        var cur = Math.round(target * ease);
+        el.innerHTML = cur + suffixHTML;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+
+  /* ---------- 滚动进入动画 ---------- */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          if (en.target.querySelector('.num[data-count]')) countUp();
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    var heroStats = document.querySelector('.hero-stats');
+    if (heroStats) io.observe(heroStats);
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    countUp();
+  }
+})();
+</script>
+</body>
+                                 </html>
